@@ -11,7 +11,9 @@
 
 **630 basic test criteria**
 
-   Resource management service sustains with 500K nodes simulated.
+   Resource management service sustains with 500K nodes simulated, 10-30 minutes, N node change ( update and add , at ~2 min time, 5k changes, ~5 min mark, 25k changes,  ~7 minutes: 1k changes. -- repeat.
+   basic base line cases with 10 minutes duration
+   basic test cases with 30 minutes duration
 
 **630 test env setup**
 
@@ -25,18 +27,15 @@
 
 Basic cases:
 
+    (baseline2-1) total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs. with 10 scheduler ( with 5K nodes instead of 25k)
     (baseline) total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 1 scheduler.
     (baseline2) total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 10 scheduler.
     total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 20 schedulers
-    total 500K nodes, in 10 regions, one region with 50K nodes, in 10 RPs, with 20 schedulers
 
 stretched goals:
-
-    (baseline) total 1m nodes, in 5 regions, one region with 200K nodes, in 10 RPs, each RP with 20K, with 1 schedulers
-    (baseline2) total 1m nodes, in 5 regions, one region with 200K nodes, in 10 RPs, each RP with 20K, with 10 schedulers
-    total 1m nodes, in 5 regions, one region with 200K nodes, in 10 RPs, each RP with 20K, with 40 schedulers
-    total 1m nodes, in 10 regions, one region with 100K nodes, in 10 RPs, each RP with 10K, with 40 schedulers
+    field goal: total 1m nodes, in 5 regions, one region with 200K nodes, in 10 RPs, each RP with 20K, with 40 schedulers
+    touch down: total 2m nodes, in 10 regions, one region with 200K nodes, in 20 RPs, each RP with 10K, with 200 schedulers
 
 **630 test client Operations**
 
-Each scheduler will do register, list and watch for its nodes
+Each scheduler will do register, list and watch for its nodes for designated time.
