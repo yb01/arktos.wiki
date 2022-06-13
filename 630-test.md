@@ -45,3 +45,8 @@ stretched goals:
 **630 test client Operations**
 
 Each scheduler will do register, list and watch for its nodes for designated time.
+todo: add the service APIs here:
+
+**Test automation**
+Admin k8s cluter
+simulators run as containers, deployed with node labels
