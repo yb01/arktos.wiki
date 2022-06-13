@@ -21,7 +21,9 @@
 **630 test env setup**
 
     Single Resource management service instance on one server machine 
-    ( start with gce n1-64 VM with 64 core and 240GB Ram, 500GB SSD, premium  network )
+    ( start with gce n1-32 VM with 32 core and 120GB Ram, 500GB SSD, premium  network )
+
+    ( client sides and the resource simulator sides can start with ni-16 core VMs)
 
     N test data service machines with one machine to simulate 1 region, so for 10 region test, there will be 10 machines.
     M test client machines with one machine to simulate 10 scheduler, so for 100 scheduler test, there will be 10 machines.
