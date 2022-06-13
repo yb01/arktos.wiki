@@ -1,6 +1,7 @@
 **630 components **
 
-    Test clients to simulate schedulers ( only the registration, list, watch part  + cache of the schedulers, each scheduler will list 25K nodes and watch -- fixed dimension for now -- we are not testing scheduler logic for now
+    Test clients to simulate schedulers ( only the registration, list, watch part  + cache of the schedulers, 
+    each scheduler will list 25K nodes and watch -- fixed dimension for now -- we are not testing scheduler logic for now
          |
          |
     Resource management service ( 630 )
@@ -14,7 +15,8 @@
 
 **630 test env setup**
 
-    Single Resource management service instance on one server machine ( start with gce n1-64 VM with 64 core and 240GB Ram, 500GB SSD, premium  network )
+    Single Resource management service instance on one server machine 
+    ( start with gce n1-64 VM with 64 core and 240GB Ram, 500GB SSD, premium  network )
 
     N test data service machines with one machine to simulate 1 region, so for 10 region test, there will be 10 machines.
     M test client machines with one machine to simulate 10 scheduler, so for 100 scheduler test, there will be 10 machines.
