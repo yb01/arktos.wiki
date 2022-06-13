@@ -17,6 +17,9 @@
 
    basic base line cases with 10 minutes duration
    basic test cases with 30 minutes duration
+
+   _(not a must have bar): node changes from simulator to scheduler within 5 seconds._
+
 ```
 **630 test env setup**
 
