@@ -10,11 +10,14 @@
     Test data service to simulate the regional resource managers, each simulate one region with 10 RP clusters       
 
 **630 basic test criteria**
+```
+   Resource management service sustains with 500K nodes simulated, 10-30 minutes, 
+   N node change ( update and add , at ~2 min time, 5k changes, ~5 min mark, 25k changes,  ~7 minutes: 1k changes. 
+   -- repeat.
 
-   Resource management service sustains with 500K nodes simulated, 10-30 minutes, N node change ( update and add , at ~2 min time, 5k changes, ~5 min mark, 25k changes,  ~7 minutes: 1k changes. -- repeat.
    basic base line cases with 10 minutes duration
    basic test cases with 30 minutes duration
-
+```
 **630 test env setup**
 
     Single Resource management service instance on one server machine 
@@ -33,6 +36,7 @@ Basic cases:
     total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 20 schedulers
 
 stretched goals:
+
     field goal: total 1m nodes, in 5 regions, one region with 200K nodes, in 10 RPs, each RP with 20K, with 40 schedulers
     touch down: total 2m nodes, in 10 regions, one region with 200K nodes, in 20 RPs, each RP with 10K, with 200 schedulers
 
