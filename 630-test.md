@@ -40,10 +40,24 @@ Basic cases:
     (baseline2) total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 10 scheduler.
     total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 20 schedulers
 
+| Test      | Total Nodes | Regions| Nodes per Region | RPs | Nodes per RP | Schedulers| Nodes per scheduler list |
+| :---:     | :---: | :---:|----:|----:|----:|----:|----:|
+|baseline   | 500K  | 2 | 250K | 10 | 25K | 1 | 25K|
+|baseline   | 500K  | 2 | 250K | 10 | 25K | 10 | 25K|
+|baseline   | 500K  | 2 | 250K | 10 | 25K | 10 | 5K |
+|    Test   | 500K  | 2 | 250K | 10 | 25K | 20 | 25K |
+
+
 stretched goals:
 
     field goal: total 1m nodes, in 5 regions, one region with 200K nodes, in 10 RPs, each RP with 20K, with 40 schedulers
     touch down: total 2m nodes, in 10 regions, one region with 200K nodes, in 20 RPs, each RP with 10K, with 200 schedulers
+
+| Test      | Total Nodes | Regions| Nodes per Region | RPs | Nodes per RP | Schedulers| Nodes per scheduler list |
+| :---:     | :---: | :---:|----:|----:|----:|----:|----:|
+|field goal | 1m  | 5 | 200K | 10 | 20K | 40 | 25K|
+|touch down | 2  | 10 | 200K | 20 | 10K | 200 | 10K|
+
 
 **630 test client Operations**
 
@@ -52,5 +66,7 @@ todo: add the service APIs here:
 
 **Test automation**
 
-Admin k8s cluter
-simulators run as containers, deployed with node labels
+One option:
+1. containerize the region manager and scheduler simulator tools
+2. setup a Admin k8s cluster with up to 20 nodes, label 10 for region managers and 10 for schedulers
+3. simulators run as containers, deployed with node labels
