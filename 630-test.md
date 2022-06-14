@@ -35,7 +35,7 @@
 
 Basic cases:
 
-| Test      | Total Nodes | Regions| Nodes per Region | RPs | Nodes per RP | Schedulers| Nodes per scheduler list |
+| Test      | Total Nodes | Regions| Nodes per Region | RPs per Region | Nodes per RP | Schedulers| Nodes per scheduler list |
 | :---:     | :---: | :---:|----:|----:|----:|----:|----:|
 |baseline   | 500K  | 2 | 250K | 10 | 25K | 1 | 25K|
 |baseline   | 500K  | 2 | 250K | 10 | 25K | 10 | 25K|
@@ -45,7 +45,7 @@ Basic cases:
 
 stretched goals:
 
-| Test      | Total Nodes | Regions| Nodes per Region | RPs | Nodes per RP | Schedulers| Nodes per scheduler list |
+| Test      | Total Nodes | Regions| Nodes per Region | RPs per Region | Nodes per RP | Schedulers| Nodes per scheduler list |
 | :---:     | :---: | :---:|----:|----:|----:|----:|----:|
 |field goal | 1m  | 5 | 200K | 10 | 20K | 40 | 25K|
 |touch down | 2  | 10 | 200K | 20 | 10K | 200 | 10K|
