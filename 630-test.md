@@ -35,11 +35,6 @@
 
 Basic cases:
 
-    (baseline2-1) total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs. with 10 scheduler ( with 5K nodes instead of 25k)
-    (baseline) total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 1 scheduler.
-    (baseline2) total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 10 scheduler.
-    total 500K nodes, in 2 regions, one region with 250K nodes in 10 RPs, with 20 schedulers
-
 | Test      | Total Nodes | Regions| Nodes per Region | RPs | Nodes per RP | Schedulers| Nodes per scheduler list |
 | :---:     | :---: | :---:|----:|----:|----:|----:|----:|
 |baseline   | 500K  | 2 | 250K | 10 | 25K | 1 | 25K|
@@ -49,9 +44,6 @@ Basic cases:
 
 
 stretched goals:
-
-    field goal: total 1m nodes, in 5 regions, one region with 200K nodes, in 10 RPs, each RP with 20K, with 40 schedulers
-    touch down: total 2m nodes, in 10 regions, one region with 200K nodes, in 20 RPs, each RP with 10K, with 200 schedulers
 
 | Test      | Total Nodes | Regions| Nodes per Region | RPs | Nodes per RP | Schedulers| Nodes per scheduler list |
 | :---:     | :---: | :---:|----:|----:|----:|----:|----:|
