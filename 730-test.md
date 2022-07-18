@@ -61,3 +61,20 @@ One option:
 1. containerize the region manager and scheduler simulator tools
 2. setup a Admin k8s cluster with up to 20 nodes, label 10 for region managers and 10 for schedulers
 3. simulators run as containers, deployed with node labels
+
+
+**Test data***
+
+| Test      | Total Nodes | Regions| Nodes per Region | RPs per Region | Nodes per RP | Schedulers| Nodes per scheduler list |
+| :---:     | :---: | :---:|----:|----:|----:|----:|----:|
+|field goal | 1m  | 5 | 200K | 10 | 20K | 40 | 25K|
+
+Current finding is:
+* with logging level 4, all components in the same region, prolonged watches, less than 1%. i.e. 99% of watch session is less than 1 second.
+* With logging level 9, all components in the same region, prolonged watches, 26-31%
+* With logging level 4, cross regions, prolonged watches, 14. – 64 % depending on how regions are spreaded.
+ 
+**Issues to be investigated**
+* env setup to support multiple regions for simulators and clients
+* reduce perf impact for debugging logging -- re-adjust some L9 loggings
+* investigate cross region perf impact root causes and fixes.
