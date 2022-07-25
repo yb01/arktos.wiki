@@ -46,7 +46,7 @@ goals:
 
 | Test      | Total Nodes | Regions| Nodes per Region | RPs per Region | Nodes per RP | Schedulers| Nodes per scheduler list |
 | :---:     | :---: | :---:|----:|----:|----:|----:|----:|
-|field goal | 1m  | 5 | 200K | 10 | 20K | 40 | 25K|
+|field goal | 1m  | 5 | 200K | 10 | 20K | 10-20 | 25K - 50K|
 |touch down | 2m  | 10 | 200K | 20 | 10K | 200 | 10K|
 
 
