@@ -78,3 +78,8 @@ Current finding is:
 * env setup to support multiple regions for simulators and clients
 * reduce perf impact for debugging logging -- re-adjust some L9 loggings
 * investigate cross region perf impact root causes and fixes.
+
+
+options and alternatives:
+1. change schedulers to 20 for the field goal test case
+2. use large server machine ( say 64 vcpus) and see perf differences
