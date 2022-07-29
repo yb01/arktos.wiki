@@ -88,7 +88,8 @@ options and alternatives:
 | :---:      | :---: | :---:|----:|----:|----:|----:|----:| ----:|
 |test-1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern|
 |test-1.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, RP down data change pattern|
-|test-2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| enable metric|
+|test-2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| enable metric, daily data change pattern|
+|test-2.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| enable metric,RP down data change pattern|
 |test-3 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, daily data change pattern|
 |test-3.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, RP down data change pattern|
 |test-4 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern|
