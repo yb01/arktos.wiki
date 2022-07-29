@@ -93,5 +93,6 @@ options and alternatives:
 |test-3 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, daily data change pattern|
 |test-3.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, RP down data change pattern|
 |test-4 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern|
-|test-5 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, all in one region|
-|test-5.1 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, all in one region|
+|test-5 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern, all in one region|
+|test-5.1 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern, all in one region|
+|test-5.2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, rp down, all in one region|
