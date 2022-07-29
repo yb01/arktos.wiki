@@ -9,16 +9,16 @@
          |
     Test data service to simulate the regional resource managers, each simulate one region with 10 RP clusters       
 
+**simulated data change patterns**
+there will be two data change patterns to simulate day to day node failures in a region and occasionally cluster down ( 25k nodes )5
+DailyRoutine: 10 node failures per region, with 5 simulators, it is 50 node failures per minutes, and total of 1500 node failures for 30 minutes.
+
+RpDown: simulate at a given time, one RP is down, all nodes in that RP were marked a failed nodes.
+
 **basic test criteria**
 ```
-   Resource management service sustains with 500K nodes simulated, 10-30 minutes, 
-   N node change ( update and add , at ~2 min time, 5k changes, ~5 min mark, 25k changes,  ~7 minutes: 1k changes. 
-   -- repeat.
-
-   basic base line cases with 10 minutes duration
-   basic test cases with 30 minutes duration
-
-   _(not a must have bar): node changes from simulator to scheduler within 5 seconds._
+   Resource management service sustains with 1m nodes simulated, 30 minutes, i.e. register, list and watch for 30 minutes
+   (not a must have bar): node changes from simulator to scheduler within 1 seconds.
 
 ```
 **test env setup**
@@ -56,12 +56,9 @@ Each scheduler will do register, list and watch for its nodes for designated tim
 todo: add the service APIs here:
 
 **Test automation**
-
-One option:
-1. containerize the region manager and scheduler simulator tools
-2. setup a Admin k8s cluster with up to 20 nodes, label 10 for region managers and 10 for schedulers
-3. simulators run as containers, deployed with node labels
-
+GCE env
+test-setup.sh
+test-teardown.sh
 
 **Test data***
 
@@ -83,3 +80,17 @@ Current finding is:
 options and alternatives:
 1. change schedulers to 20 for the field goal test case
 2. use large server machine ( say 64 vcpus) and see perf differences
+
+
+**730 sign off tests**
+
+| Test       | Total Nodes | Regions|Nodes per Region| RPs per Region | Nodes per RP | Schedulers| Nodes per scheduler list | Notes |
+| :---:      | :---: | :---:|----:|----:|----:|----:|----:| ----:|
+|test-1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern|
+|test-1.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, RP down data change pattern|
+|test-2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| enable metric|
+|test-3 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, daily data change pattern|
+|test-3.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, RP down data change pattern|
+|test-4 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern|
+|test-5 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, all in one region|
+|test-5.1 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, all in one region|
