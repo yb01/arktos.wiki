@@ -84,18 +84,19 @@ options and alternatives:
 
 **730 sign off tests**
 
-| Test       | Total Nodes | Regions|Nodes per Region| RPs per Region | Nodes per RP | Schedulers| Nodes per scheduler list | Notes |
-| :---:      | :---: | :---:|----:|----:|----:|----:|----:| ----:|
-|test-1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern|
-|test-1.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, RP down data change pattern|
-|test-2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| enable metric, daily data change pattern|
-|test-2.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| enable metric,RP down data change pattern|
-|test-3 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, daily data change pattern|
-|test-3.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, RP down data change pattern|
-|test-4 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern|
-|test-5 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern, all in one region|
-|test-5.1 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern, all in one region|
-|test-5.2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, rp down, all in one region|
+| Test       | Total Nodes | Regions|Nodes per Region| RPs per Region | Nodes per RP | Schedulers| Nodes per scheduler list | Notes | Register<br>Latency<br>(ms) | List<br>Latency<br>(ms) | Watch<br>P50(ms) | P90(ms) | P99(ms) |
+| :---:      | :---: | :---:|----:|----:|----:|----:|----:| ----:|----:|----:|----:|----:| ----:|
+|test-1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern|301|871|108|175|211|
+|test-1.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, RP down data change pattern|374|1012|1021|1137|1156|
+|test-2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| enable metric, daily data change pattern|298|1097|116|181|201|
+|test-2.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| enable metric,RP down data change pattern|359|1012|1002|1074|1093|
+|test-3 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, daily data change pattern|369|1766|109|173|217|
+|test-3.1 | 1m  | 5 | 200K | 10 | 20K | 20 | 50K| disable metric, RP down data change pattern|337|1679|877|1174|1200|
+|test-4 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern|135|811|92|161|195|
+|test-5 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern, all in one region||||||
+|test-5.1 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern, all in one region||||||
+|test-5.2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, rp down, all in one region||||||
+
 
 *** Regions each components deployed
 
