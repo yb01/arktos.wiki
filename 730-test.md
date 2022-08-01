@@ -96,3 +96,32 @@ options and alternatives:
 |test-5 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern, all in one region|
 |test-5.1 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern, all in one region|
 |test-5.2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, rp down, all in one region|
+
+*** Regions each components deployed
+
+
+### Service:
+
+|        Region |             Location |
+|--------------:|---------------------:|
+| us Central-1a | Council bluffs, IOWA |
+
+
+
+### Simulators:
+
+|        Region |             Location |
+|--------------:|---------------------:|
+| us Central-1a | Council bluffs, IOWA |
+|    us east1-b |    Moncks COrner, SC |
+|    us west2-a |               LA, CA |
+|    us west3-c | Salt Lake city, Utah |
+|    us west4-a |    las Vegas, Nevada |
+
+
+### Schedulers:
+
+|     Region |             Location |
+|-----------:|---------------------:|
+| us west3-b | Salt Lake city, Utah |
+| us east4-b |    Ashburn, Virginia |
