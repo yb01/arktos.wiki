@@ -95,7 +95,7 @@ options and alternatives:
 |test-4 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern|135|811|92|161|195|
 |test-5 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, daily data change pattern, all in one region||||||
 |test-5.1 | 1m  | 5 | 200K | 10 | 20K | 40 | 25K| disable metric, daily data change pattern, all in one region||||||
-|test-5.2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, rp down, all in one region||||||
+|test-5.2 | 1m  | 5 | 200K | 10 | 20K | 20 | 25K| disable metric, rp down, all in one region|209|641|451|513|529|
 
 
 *** Regions each components deployed
